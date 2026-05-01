@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; font-size: 12px; }
+h1, h2 { color: #2F5597; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+th, td { border: 1px solid #ddd; padding: 6px; }
+th { background-color: #f2f2f2; text-align: left; }
+.section { margin-bottom: 30px; }
+</style>
+</head><body>
+<div class='section'><h2>Stale Accounts</h2><table> <colgroup><col/><col/><col/><col/><col/></colgroup> <tr><th>Name</th><th>SamAccountName</th><th>Enabled</th><th>LastLogonDate</th><th>Type</th></tr> <tr><td>TestUser1</td><td>testuser1</td><td>True</td><td>1/1/2026 2:18:42 PM</td><td>User</td></tr> <tr><td>TestComputer1</td><td>TESTPC01$</td><td>False</td><td>10/13/2025 2:18:42 PM</td><td>Computer</td></tr> </table></div>
+<div class='section'><h2>Password Expiry (Within Threshold)</h2><table> <colgroup><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>Name</th><th>SamAccountName</th><th>PasswordExpiry</th><th>DaysToExpire</th><th>PasswordNeverExpires</th><th>PasswordLastSet</th></tr> <tr><td>Alice</td><td>alice</td><td>5/6/2026 2:18:42 PM</td><td>5</td><td>False</td><td>4/11/2026 2:18:42 PM</td></tr> <tr><td>Bob</td><td>bob</td><td>5/3/2026 2:18:42 PM</td><td>2</td><td>False</td><td>3/22/2026 2:18:42 PM</td></tr> </table></div>
+<div class='section'><h2>Privileged Users</h2><table> <colgroup><col/><col/><col/><col/></colgroup> <tr><th>Name</th><th>SamAccountName</th><th>ObjectClass</th><th>Group</th></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Domain Admins</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Enterprise Admins</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Schema Admins</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Administrators</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Account Operators</td></tr> </table></div>
+<div class='section'><h2>Locked-Out Users</h2><table> <colgroup><col/><col/><col/><col/></colgroup> <tr><th>Name</th><th>SamAccountName</th><th>LockedOut</th><th>LastLogonDate</th></tr> <tr><td>LockedUser1</td><td>locked1</td><td></td><td>4/30/2026 2:18:42 PM</td></tr> </table></div>
+<div class='section'><h2>Group Audit (Orphaned & Sensitive)</h2><table> <colgroup><col/><col/><col/><col/><col/></colgroup> <tr><th>Name</th><th>SamAccountName</th><th>ObjectClass</th><th>Group</th><th>Type</th></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Domain Admins</td><td>SensitiveGroupMember</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Enterprise Admins</td><td>SensitiveGroupMember</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Schema Admins</td><td>SensitiveGroupMember</td></tr> <tr><td>AdminUser</td><td>adminuser</td><td>User</td><td>Administrators</td><td>SensitiveGroupMember</td></tr> </table></div>
+<table>
+</table>
+</body></html>
